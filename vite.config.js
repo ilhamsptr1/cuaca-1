@@ -1,7 +1,8 @@
 import { defineConfig } from 'vite'
-// import plugin lain jika ada, misalnya react()
+import react from '@vitejs/plugin-react'
 
+// https://vitejs.dev/config/
 export default defineConfig({
-  // ... konfigurasi plugin Anda
-  base: '/cuaca-1/', // <-- Tambahkan baris ini sesuai nama repo Anda
+  plugins: [react()],
+  base: '/cuaca-1/', // <-- TAMBAHKAN BARIS INI
 })
